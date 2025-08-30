@@ -361,6 +361,10 @@ mod system;
 #[macro_use]
 mod quantity;
 
+#[cfg(feature = "ops-traits")]
+#[macro_use]
+mod ops_traits;
+
 #[macro_use]
 mod unit;
 

@@ -423,6 +423,15 @@ macro_rules! quantity {
             }
         }
 
+        #[cfg(feature = "ops-traits")]
+        pub mod ops {
+             quantity_ops_traits!($quantity);
+
+             storage_types! {
+                quantity_ops_traits_impl!($quantity);
+             }
+        }
+
         mod str {
             storage_types! {
                 use $crate::lib::str::FromStr;

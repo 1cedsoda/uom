@@ -28,6 +28,7 @@ members = [
 ]
 
 [dependencies]
+paste = { version = "1.0.15", optional = true }
 num-traits = { version = "0.2", default-features = false }
 num-rational = { version = "0.4", optional = true, default-features = false }
 num-bigint = { version = "0.4", optional = true, default-features = false, features = ["std"] }
@@ -78,6 +79,7 @@ use_serde = ["serde"]
 rational-support = ["num-rational"]
 bigint-support = ["num-bigint", "num-rational/num-bigint-std"]
 complex-support = ["num-complex"]
+ops-traits = ["dep:paste"]
 
 [[example]]
 name = "base"
